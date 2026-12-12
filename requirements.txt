@@ -1,4 +1,4 @@
-# Semana 1: datos y grafos
+# Datos y grafos
 pandas>=2.2
 pyarrow>=15
 duckdb>=1.0
@@ -9,8 +9,8 @@ kaggle
 pytest
 
 # Se agregan más adelante:
-# xgboost, scikit-learn, shap, mlflow           (semana 5)
-# torch, torch_geometric                       (semana 6)
-# pydantic, langgraph                          (semana 9)
-# fastapi, uvicorn                             (semana 11)
-# streamlit, pyvis                             (semana 12)
+# xgboost, scikit-learn, shap, mlflow           (modelo base)
+# torch, torch_geometric                       (GNN)
+# pydantic, langgraph                          (agente LLM)
+# fastapi, uvicorn                             (API)
+# streamlit, pyvis                             (dashboard)

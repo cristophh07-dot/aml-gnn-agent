@@ -4,16 +4,15 @@
 > (anillos, cuentas puente, transferencias fraccionadas) con redes neuronales de grafos,
 > y generar con un agente LLM un reporte de investigación para el analista de cumplimiento.
 
-## Estado
+## Hoja de ruta
 
-| Semana | Fase | Estado |
-| --- | --- | --- |
-| 1 | Grafos y NetworkX | En curso |
-| 2–3 | Teoría de GNN y PyG | Pendiente |
-| 4–5 | Datos, EDA y baseline XGBoost | Pendiente |
-| 6–8 | GNN y armado de casos | Pendiente |
-| 9–10 | Agente LLM | Pendiente |
-| 11–13 | API, dashboard, Docker | Pendiente |
+- [ ] Exploración del grafo de transacciones
+- [ ] Modelo base: XGBoost con variables tabulares y de grafo
+- [ ] Red neuronal de grafos (GraphSAGE / GAT con adaptaciones para multigrafos dirigidos)
+- [ ] Armado de casos sospechosos y explicabilidad
+- [ ] Agente LLM que redacta el reporte de investigación
+- [ ] API con FastAPI y dashboard del grafo
+- [ ] Docker y demo pública
 
 ## Datos
 
