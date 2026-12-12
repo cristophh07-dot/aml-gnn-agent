@@ -1,0 +1,10 @@
+[project]
+name = "aml-gnn-agent"
+version = "0.1.0"
+description = "Detección de lavado de activos con GNN y un agente LLM"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+# Permite que las pruebas importen el paquete src/ desde la raíz del proyecto
+pythonpath = ["."]
+testpaths = ["tests"]
