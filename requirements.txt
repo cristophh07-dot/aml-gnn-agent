@@ -1,0 +1,16 @@
+# Semana 1: datos y grafos
+pandas>=2.2
+pyarrow>=15
+duckdb>=1.0
+networkx>=3.2
+matplotlib>=3.8
+jupyter
+kaggle
+pytest
+
+# Se agregan más adelante:
+# xgboost, scikit-learn, shap, mlflow           (semana 5)
+# torch, torch_geometric                       (semana 6)
+# pydantic, langgraph                          (semana 9)
+# fastapi, uvicorn                             (semana 11)
+# streamlit, pyvis                             (semana 12)

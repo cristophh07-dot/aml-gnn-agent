@@ -1,0 +1,18 @@
+# Datos: nunca se suben (pesan GB y se descargan con src/data/download.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Experimentos y secretos
+mlruns/
+.env
+kaggle.json
